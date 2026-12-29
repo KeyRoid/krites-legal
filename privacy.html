@@ -13,20 +13,20 @@ nav{font-size:13px;margin-bottom:20px}nav a{margin-right:14px}
 <h1>Privacy Policy / プライバシーポリシー</h1>
 <h2>日本語（正本）</h2>
 <h3>最終更新日</h3>
-<p>2026-07-16</p>
+<p>2026-12-29</p>
 <p>Krites（以下「本アプリ」）は、利用者本人が自分の集中時間を管理するためのアプリです。本ポリシーは、本アプリが取り扱う情報、利用目的、保存、共有、削除について説明します。</p>
 <h3>1. 基本方針</h3>
 <p>本アプリは、利用者が自分で決めた集中ルールを実行しやすくするために、必要な最小限の情報だけを扱います。広告配信、第三者トラッキング、データ販売は行いません。</p>
-<p>本アプリは、利用者が何を読んだか、何を入力したか、何を話したかを収集するサービスではありません。</p>
+<p>本アプリは、利用者がほかのアプリやサイトで何を読んだか、何を入力したか、何を話したかを収集するサービスではありません。</p>
 <h3>2. 取得・保存する情報</h3>
-<p>本アプリは、機能提供に必要な情報を Google Firebase（Cloud Firestore / Authentication、東京 <code>asia-northeast1</code>）に保存します。</p>
+<p>本アプリは、機能提供に必要な情報を Google Firebase に保存します。設定や記録（Cloud Firestore）は日本（東京 <code>asia-northeast1</code>）に、匿名アカウントの情報（Firebase Authentication）は米国に保存されます。</p>
 <table>
 <tr><th>種類</th><th>内容</th><th>利用目的</th></tr>
 <tr><td>アカウント情報</td><td>アプリが自動発行する匿名ユーザーID（Firebase Authentication）。氏名・メールアドレスの入力は不要です</td><td>本人のデータ保存、同期、アカウント管理</td></tr>
 <tr><td>ブロック設定</td><td>スケジュール、曜日、時間帯、モード、Homeの今すぐ集中対象、常に許可する設定、ハードモード設定、移行互換用の旧保存パターン</td><td>利用者が設定した集中ルールの保存、適用、旧データ移行</td></tr>
 <tr><td>制限対象の選択データ</td><td>iOS の Family Controls で選ばれた対象の不透明な選択データ、対象数</td><td>端末内の制限適用、設定の復元、必要な範囲の同期</td></tr>
 <tr><td>Mac / Chrome ルール</td><td>利用者が登録したドメイン、URL パス、ラベル、スケジュール</td><td>Chrome 拡張で利用者本人のルールを適用するため</td></tr>
-<tr><td>ブロック・解除記録</td><td>ブロック、一時解除、緊急脱出、端末種別、日時、時間、任意メモ</td><td>解除回数、本人の記録、動作診断</td></tr>
+<tr><td>ブロック・解除記録</td><td>ブロック、一時解除、緊急脱出、端末種別、日時、時間、一時解除のメモ（任意）、緊急脱出の理由（120文字以上の入力が必要）</td><td>解除回数、本人の記録、動作診断</td></tr>
 <tr><td>統計</td><td>iPhoneで実効シールドが有効だった日付別時間、Shieldの「閉じる」回数</td><td>ホームやログ画面で、確認できた結果だけを表示するため</td></tr>
 <tr><td>接続状態</td><td>Mac 拡張の最終同期時刻、有効状態、バージョン、ペアリング情報</td><td>クロスデバイス同期と診断表示</td></tr>
 <tr><td>購入状態</td><td>RevenueCat を通じたサブスクリプション・買い切りの状態、商品ID、有効期限</td><td>Pro 機能の利用可否判定、購入復元</td></tr>
@@ -39,7 +39,7 @@ nav{font-size:13px;margin-bottom:20px}nav a{margin-right:14px}
 <p>Mac / Chrome 拡張は、利用者が登録したサイトや URL ルールを Chrome 上で判定し、対象に一致したページを集中画面へ切り替えます。</p>
 <ul>
 <li>URL の照合はブラウザ内で行います。</li>
-<li>完全な閲覧履歴や訪問URL一覧、ページ内容、フォーム入力、パスワード、メッセージ内容は送信・保存しません。</li>
+<li>完全な閲覧履歴や訪問URL一覧、閲覧したサイトのページ内容、フォーム入力、パスワード、メッセージ内容は送信・保存しません。緊急脱出のときに拡張の画面で入力した理由は、解除の記録として保存します。</li>
 <li>ブロックが発動した場合は、利用者が設定した対象ラベル・対象種別、日時、端末種別など、本人の記録表示に必要な情報だけをFirebaseへ保存します。Chrome Web Storeの分類上、このdomain/URLとの操作はウェブ閲覧アクティビティとして申告します。</li>
 <li>Chrome が起動していない、拡張が無効、同期未完了、Chrome 以外のブラウザ、通常設定でのシークレットウィンドウでは動作しません。</li>
 <li>同期には最大で約5分かかる場合があります。</li>
@@ -48,28 +48,28 @@ nav{font-size:13px;margin-bottom:20px}nav a{margin-right:14px}
 <p>本アプリは、以下を取得しません。</p>
 <ul>
 <li>閲覧履歴そのもの</li>
-<li>パスワード、フォーム入力内容</li>
+<li>ほかのアプリやサイトで入力したパスワード、フォームの内容</li>
 <li>メッセージ、メール、通話、音声の内容</li>
-<li>位置情報</li>
+<li>GPS などによる正確な位置情報</li>
 <li>連絡先、写真、マイク、カメラ</li>
 <li>広告識別子を使ったトラッキング情報</li>
 </ul>
 <h3>6. 外部サービス</h3>
 <p>本アプリは、以下の外部サービスを利用します。</p>
 <ul>
-<li>Google Firebase: 認証、Firestore 保存、同期</li>
-<li>RevenueCat: サブスクリプション・買い切りの購入状態管理</li>
+<li>Google Firebase: 認証、Firestore 保存、同期。Firebase Authentication は、不正な利用を防ぐために IP アドレスも記録し、数週間保存します。Firebase の部品は、端末の機種、OS、アプリの識別名、開発に使った仕組みの種類などの診断情報も Google に送ります。この診断情報は、利用者や端末を見分ける番号とは結び付けられません。Google は、どの機種やバージョンが使われているかを知り、Firebase を改善するために使います</li>
+<li>RevenueCat: サブスクリプション・買い切りの購入状態管理。RevenueCat の部品は、匿名ユーザーID と一緒に、端末の機種、OS、言語、App Store の国、取得できる場合は端末の識別子（IDFV）などを送ります。RevenueCat は、IP アドレスから割り出した国も記録します（国を割り出した後の IP アドレスは残しません）。購入の管理と集計に使い、広告には使いません</li>
 <li>Apple App Store: 決済、購入復元（購入は利用者の Apple ID に紐づいて処理されます）</li>
 <li>Chrome Web Store / Chrome Extension APIs: Mac / Chrome 拡張の配布とブラウザ内制御</li>
 </ul>
-<p>本アプリは、広告SDK、第三者広告トラッキング、データ販売を行いません。</p>
+<p>本アプリは、広告SDK、第三者広告トラッキング、データ販売を行いません。Google と RevenueCat は、それぞれの契約で定めたデータ処理の条件に従い、本ポリシーと同等の保護の下でデータを扱います。</p>
 <h3>7. 保存期間と削除</h3>
 <p>データは、アカウントが有効である間、機能提供に必要な範囲で保存されます。</p>
-<p>アプリ内のアカウント削除から、Krites 側に保存されたデータを削除できます。削除対象には、スケジュール、設定、保存パターン、今すぐ集中、常に許可する設定、ハードモード状態、イベント、統計、接続状態、購入状態の記録、ローカル状態が含まれます。</p>
+<p>アプリ内のアカウント削除から、Krites 側に保存されたデータを削除できます。削除対象には、スケジュール、設定、保存パターン、今すぐ集中、常に許可する設定、ハードモード状態、イベント、統計、接続状態、購入状態の記録、ローカル状態が含まれます。購入の記録は、購入の確認と復元のために RevenueCat に残ります。</p>
 <p>アカウント削除後に本アプリを再度利用し始めても、以前の Krites データは復元されません（新しい匿名アカウントとして開始します）。</p>
 <p>ただし、Apple のサブスクリプション解約は別手続きです。アカウント削除やアプリ削除だけでは、自動更新は停止しません。</p>
 <h3>8. 国外からの利用</h3>
-<p>本アプリの Firebase データは、日本（東京 <code>asia-northeast1</code>）に保存されます。日本国外から利用する場合、データが日本に転送・保存されることに同意したものとみなされます。</p>
+<p>本アプリの設定や記録（Cloud Firestore）は日本（東京 <code>asia-northeast1</code>）に、匿名アカウントの情報（Firebase Authentication）と RevenueCat が扱う情報は米国に保存されます。日本国外から利用する場合も、データは日本と米国に転送・保存されます。</p>
 <h3>9. 子どものプライバシー</h3>
 <p>本アプリは一般向けであり、13歳未満の子どもから意図的に個人情報を収集しません。</p>
 <h3>10. ポリシーの変更</h3>
@@ -83,9 +83,9 @@ nav{font-size:13px;margin-bottom:20px}nav a{margin-right:14px}
 <li>特定商取引法に基づく表記：<a href="https://keyroid.github.io/krites-legal/tokushoho.html">https://keyroid.github.io/krites-legal/tokushoho.html</a></li>
 </ul>
 <h2>English Summary</h2>
-<p>Krites is a self-management focus app. No sign-in is required; Krites creates an anonymous account automatically. It stores only the information needed to provide the service: an anonymous account ID, blocking settings, schedules, selected-target data, block/unblock records, stats, Mac extension sync status, pairing information, and purchase entitlement status.</p>
+<p>Krites is a self-management focus app. No sign-in is required; Krites creates an anonymous account automatically. It stores only the information needed to provide the service: an anonymous account ID, blocking settings, schedules, selected-target data, block/unblock records (including an optional memo for a normal unlock and the required written reason for an emergency escape), stats, Mac extension sync status, pairing information, and purchase entitlement status.</p>
 <p>Krites uses Apple's Screen Time / Family Controls for iOS self-management. Family Controls selections are opaque data; Krites cannot translate them into human-readable app or website names. The opaque encoded selection and its count are stored in the user's Firebase account for restoring and synchronizing schedules and settings; Krites does not store them as a human-readable app list or browsing history.</p>
-<p>The Mac / Chrome extension checks matching URLs locally in the browser and switches matching pages to a focus screen. It does not upload a complete browsing history, visited URL list, page content, form input, passwords, or messages. When a configured target is blocked, it stores only that target label/type, the time, and device type in Firebase for the user's own record. Chrome Web Store disclosure classifies this domain/URL interaction as web browsing activity. It works only when Chrome is running, the extension is enabled, and sync has completed; sync may take about 5 minutes.</p>
-<p>Krites uses Firebase, RevenueCat, Apple App Store, and Chrome Extension APIs. It does not use ad SDKs, third-party ad tracking, or data selling.</p>
-<p>Account deletion deletes the Krites account data, but it does not cancel an Apple subscription. Subscriptions must be canceled in Apple ID subscription settings.</p>
-<p>Contact: Support page: <a href="https://keyroid.github.io/ks-app/support.html">https://keyroid.github.io/ks-app/support.html</a></p><p class="updated">最終更新日：2026-07-16／ 提供者：K's App（開発者：KENTA OSAWA）</p></main></body></html>
+<p>The Mac / Chrome extension checks matching URLs locally in the browser and switches matching pages to a focus screen. It does not upload a complete browsing history, visited URL list, or any page content, form input, passwords, or messages from the sites you visit. If you use the emergency escape in the extension, the written reason is stored with your unblock records. When a configured target is blocked, it stores only that target label/type, the time, and device type in Firebase for the user's own record. Chrome Web Store disclosure classifies this domain/URL interaction as web browsing activity. It works only when Chrome is running, the extension is enabled, and sync has completed; sync may take about 5 minutes.</p>
+<p>Krites uses Firebase, RevenueCat, Apple App Store, and Chrome Extension APIs. It does not use ad SDKs, third-party ad tracking, or data selling. Firebase Authentication also logs the IP address to prevent abuse and keeps it for a few weeks. The Firebase components also send Google diagnostic information such as the device model, OS, app bundle ID, and developer platform; it is never linked to a user or device identifier, and Google uses it to see which platforms and versions are in use and to improve Firebase. The RevenueCat component sends the anonymous account ID together with the device model, OS, language, App Store country and, when available, a device identifier (IDFV). RevenueCat also records the country it derives from the IP address and does not keep the IP address after that. RevenueCat uses this information to manage purchases and provide purchase analytics, not for advertising. Google and RevenueCat handle the data under their data processing terms, with protection equal to this policy. Settings and records (Cloud Firestore) are stored in Tokyo, Japan; the anonymous account (Firebase Authentication) and the information held by RevenueCat are stored in the United States.</p>
+<p>Account deletion deletes the Krites account data, but it does not cancel an Apple subscription. Subscriptions must be canceled in Apple ID subscription settings. Purchase records stay with RevenueCat so that purchases can be verified and restored.</p>
+<p>Contact: Support page: <a href="https://keyroid.github.io/ks-app/support.html">https://keyroid.github.io/ks-app/support.html</a></p><p class="updated">最終更新日：2026-12-29／ 提供者：K's App（開発者：KENTA OSAWA）</p></main></body></html>
